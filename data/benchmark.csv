@@ -1,0 +1,41 @@
+company,slug,industry,total_profiles,us_profiles,former_profiles,engineering,sales,vps,hr_recruiting,finder_url
+Amazon,amazon,Software Development,636317,188653,790699,64733,21047,5123,13240,https://peoplesearch.im/tools/company-employee-finder/amazon
+Walmart,walmart,Retail,165941,117824,436244,4649,9670,5260,1767,https://peoplesearch.im/tools/company-employee-finder/walmart
+Microsoft,microsoft,Software Development,425772,110653,520782,87144,14107,14829,4388,https://peoplesearch.im/tools/company-employee-finder/microsoft
+Google,google,Software Development,307062,110274,288935,86048,7491,7080,3727,https://peoplesearch.im/tools/company-employee-finder/google
+JPMorganChase,jpmorganchase,Financial Services,169339,88658,363041,26244,1439,47126,1781,https://peoplesearch.im/tools/company-employee-finder/jpmorganchase
+Wells Fargo,wellsfargo,Financial Services,125539,88401,373944,15667,1959,24473,1495,https://peoplesearch.im/tools/company-employee-finder/wellsfargo
+Apple,apple,Computers and Electronics Manufacturing,202044,83102,289893,41896,9840,2901,1919,https://peoplesearch.im/tools/company-employee-finder/apple
+Kaiser Permanente,kaiser-permanente,Hospitals and Health Care,82494,75373,109755,2546,416,4331,958,https://peoplesearch.im/tools/company-employee-finder/kaiser-permanente
+Deloitte,deloitte,Business Consulting and Services,389711,71853,1025770,18212,845,21725,5647,https://peoplesearch.im/tools/company-employee-finder/deloitte
+Lockheed Martin,lockheed-martin,Defense and Space Manufacturing,80174,70235,147299,33481,310,1982,924,https://peoplesearch.im/tools/company-employee-finder/lockheed-martin
+Boeing,boeing,Aviation & Aerospace,85719,64508,131935,28542,573,2292,1070,https://peoplesearch.im/tools/company-employee-finder/boeing
+Amazon Web Services (AWS),amazon-web-services,IT Services and IT Consulting,128240,56824,158804,33627,5023,1302,1305,https://peoplesearch.im/tools/company-employee-finder/amazon-web-services
+"Keller Williams Realty, LLC",keller-williams-realty-llc,Real Estate,62010,53900,69207,86,2909,844,48,https://peoplesearch.im/tools/company-employee-finder/keller-williams-realty-llc
+Meta,meta,Software Development,100571,52686,96217,31296,1193,3416,971,https://peoplesearch.im/tools/company-employee-finder/meta
+IBM,ibm,IT Services and IT Consulting,244760,50428,975132,55167,9934,4346,4578,https://peoplesearch.im/tools/company-employee-finder/ibm
+Northrop Grumman,northrop-grumman-corporation,Defense and Space Manufacturing,57520,49736,105185,22950,54,2286,835,https://peoplesearch.im/tools/company-employee-finder/northrop-grumman-corporation
+Citi,citi,Financial Services,139167,48201,437106,7210,3079,45256,1989,https://peoplesearch.im/tools/company-employee-finder/citi
+Fidelity Investments,fidelity-investments,Financial Services,59190,47925,118734,10957,366,11491,649,https://peoplesearch.im/tools/company-employee-finder/fidelity-investments
+PwC,pwc,Professional Services,141963,46350,624330,3022,345,11900,1529,https://peoplesearch.im/tools/company-employee-finder/pwc
+Cisco,cisco,Software Development,113436,39016,219506,29352,5086,4800,1046,https://peoplesearch.im/tools/company-employee-finder/cisco
+Oracle,oracle,IT Services and IT Consulting,110601,37961,343136,27642,7432,12284,1065,https://peoplesearch.im/tools/company-employee-finder/oracle
+NYC Public Schools,nyc-department-of-education,Primary and Secondary Education,39497,36200,38896,300,3,1063,104,https://peoplesearch.im/tools/company-employee-finder/nyc-department-of-education
+Kroger,kroger,Commerce de détail,38227,33970,76279,941,1025,460,611,https://peoplesearch.im/tools/company-employee-finder/kroger
+Salesforce,salesforce,Software Development,80063,33960,114906,13042,5298,12313,634,https://peoplesearch.im/tools/company-employee-finder/salesforce
+Uber,uber-com,Internet Marketplace Platforms,87923,31427,126478,6376,888,824,476,https://peoplesearch.im/tools/company-employee-finder/uber-com
+UnitedHealth Group,unitedhealth-group,Hospitals and Health Care,42936,30795,113986,4131,847,5212,305,https://peoplesearch.im/tools/company-employee-finder/unitedhealth-group
+DoorDash,doordash,Software Development,34610,29104,35465,2348,520,423,184,https://peoplesearch.im/tools/company-employee-finder/doordash
+Abbott,abbott-,Hospitals and Health Care,137685,29034,168933,7303,9976,4149,1281,https://peoplesearch.im/tools/company-employee-finder/abbott-
+The Walt Disney Company,the-walt-disney-company,Entertainment Providers,40625,27401,128181,2920,1697,2791,896,https://peoplesearch.im/tools/company-employee-finder/the-walt-disney-company
+Comcast,comcast,Telecommunications,34492,26765,91150,8083,2836,3135,619,https://peoplesearch.im/tools/company-employee-finder/comcast
+eXp Realty,exp-realty,Real Estate,33152,26371,21240,69,1302,210,41,https://peoplesearch.im/tools/company-employee-finder/exp-realty
+ADP,adp,Human Resources Services,71068,24628,125245,3116,6221,3270,2034,https://peoplesearch.im/tools/company-employee-finder/adp
+Adobe,adobe,Software Development,111964,23438,72498,8922,6704,2897,725,https://peoplesearch.im/tools/company-employee-finder/adobe
+Merck,merck,Pharmaceutical Manufacturing,30801,23403,105455,1204,1260,8159,323,https://peoplesearch.im/tools/company-employee-finder/merck
+Northwell Health,northwell-health,Hospitals and Health Care,23644,22122,27296,346,16,2135,373,https://peoplesearch.im/tools/company-employee-finder/northwell-health
+CBRE,cbre,Real Estate,45109,21901,105949,3352,815,8389,484,https://peoplesearch.im/tools/company-employee-finder/cbre
+AbbVie,abbvie,Pharmaceutical Manufacturing,45633,21472,59501,1704,3007,6545,795,https://peoplesearch.im/tools/company-employee-finder/abbvie
+JLL,jll,Real Estate,59351,21368,114335,3653,706,9967,761,https://peoplesearch.im/tools/company-employee-finder/jll
+Coldwell Banker Realty,cbrealty,Real Estate,22757,21089,22664,10,2970,337,14,https://peoplesearch.im/tools/company-employee-finder/cbrealty
+Compass,compassinc,Real Estate,23005,20788,17174,336,1166,828,17,https://peoplesearch.im/tools/company-employee-finder/compassinc
